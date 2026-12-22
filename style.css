@@ -8,8 +8,8 @@ body {
   display: grid;
   place-items: center;
   padding: 16px;
-  background: #e8ecf1;
-  color: #1c2430;
+  background: linear-gradient(135deg, #39ff14, #ff00ff);
+  color: #7a00b8;
   font-family: system-ui, "Segoe UI", sans-serif;
 }
 
@@ -17,8 +17,9 @@ body {
   width: 100%;
   max-width: 340px;
   padding: 20px;
+  border: 8px solid #ff0000;
   border-radius: 16px;
-  background: #fff;
+  background: #d4a900;
   box-shadow: 0 8px 30px rgb(28 36 48 / 15%);
 }
 
@@ -32,14 +33,14 @@ h1 {
   margin-bottom: 16px;
   padding: 12px 16px;
   border-radius: 10px;
-  background: #1c2430;
-  color: #fff;
+  background: #6b7000;
+  color: #ffc0f0;
   text-align: right;
 }
 
 .rechnung {
   min-height: 1.5em;
-  color: #b4bfce;
+  color: #ffc0f0;
   font-size: 0.95rem;
   overflow-wrap: anywhere;
 }
@@ -62,8 +63,8 @@ button {
   min-height: 58px;
   border: 0;
   border-radius: 10px;
-  background: #eef1f5;
-  color: inherit;
+  background: #ff7a00;
+  color: #004d4d;
   font: inherit;
   font-size: 1.3rem;
   cursor: pointer;
@@ -79,7 +80,7 @@ button:active {
 }
 
 button:focus-visible {
-  outline: 3px solid #1c2430;
+  outline: 3px solid #0000ff;
   outline-offset: 2px;
 }
 
@@ -88,14 +89,16 @@ button:focus-visible {
 }
 
 .funktion {
-  background: #d5dce6;
+  background: #5c4010;
+  color: #9dff00;
 }
 
 .operator {
-  background: #d6e4fb;
+  background: #e6007e;
+  color: #ffff00;
 }
 
 .gleich {
-  background: #1d5fc4;
-  color: #fff;
+  background: #00e5d0;
+  color: #c40000;
 }
