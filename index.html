@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Taschenrechner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="rechner">
+    <h1>Taschenrechner</h1>
+    <div class="anzeige">
+      <div id="rechnung" class="rechnung"></div>
+      <output id="ergebnis" class="ergebnis">0</output>
+    </div>
+    <div class="tasten">
+      <button type="button" class="breit funktion" data-taste="C" aria-label="Alles löschen">C</button>
+      <button type="button" class="funktion" data-taste="DEL" aria-label="Letztes Zeichen löschen">⌫</button>
+      <button type="button" class="operator" data-taste="/" aria-label="Geteilt durch">÷</button>
+      <button type="button" data-taste="7">7</button>
+      <button type="button" data-taste="8">8</button>
+      <button type="button" data-taste="9">9</button>
+      <button type="button" class="operator" data-taste="*" aria-label="Mal">×</button>
+      <button type="button" data-taste="4">4</button>
+      <button type="button" data-taste="5">5</button>
+      <button type="button" data-taste="6">6</button>
+      <button type="button" class="operator" data-taste="-" aria-label="Minus">−</button>
+      <button type="button" data-taste="1">1</button>
+      <button type="button" data-taste="2">2</button>
+      <button type="button" data-taste="3">3</button>
+      <button type="button" class="operator" data-taste="+" aria-label="Plus">+</button>
+      <button type="button" class="breit" data-taste="0">0</button>
+      <button type="button" data-taste="," aria-label="Komma">,</button>
+      <button type="button" class="gleich" data-taste="=" aria-label="Ist gleich">=</button>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

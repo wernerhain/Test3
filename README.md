@@ -1,10 +1,23 @@
-# Test3
+# Test3 – Taschenrechner
 
-Neues Projekt, noch ohne Inhalt.
+Ein einfacher Taschenrechner aus HTML, CSS und JavaScript, ohne Abhängigkeiten.
 
-## Einrichtung
+## Starten
 
 ```bash
 git clone https://github.com/wernerhain/Test3.git
-cd Test3
 ```
+
+Danach `index.html` im Browser öffnen.
+
+## Bedienung
+
+| Taste | Tastatur | Funktion |
+| --- | --- | --- |
+| `0`–`9`, `,` | Ziffern, `,` oder `.` | Zahl eingeben |
+| `+` `−` `×` `÷` | `+` `-` `*` `/` | Rechenart |
+| `=` | Enter oder `=` | Ausrechnen |
+| `⌫` | Rücktaste | Letztes Zeichen löschen |
+| `C` | Escape | Alles löschen |
+
+Es gilt Punkt vor Strich: `2 + 3 × 4` ergibt `14`.
